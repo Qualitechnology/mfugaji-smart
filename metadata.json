@@ -1,0 +1,12 @@
+{
+  "name": "Mfugaji Smart",
+  "description": "A comprehensive livestock management application designed for Tanzanian farmers to track health, manage breeding, and access markets.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "AI-powered veterinary assistance",
+    "Livestock health and breeding tracking",
+    "Real-time marketplace for Tanzanian farmers"
+  ]
+}
